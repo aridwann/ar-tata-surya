@@ -1,0 +1,5 @@
+C:/D/Coding/Unity/ARTataSurya/.utmp/RelWithDebInfo/4s6n5f54/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/D/Coding/Unity/ARTataSurya/.utmp/RelWithDebInfo/4s6n5f54/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/D/Coding/Unity/ARTataSurya/.utmp/RelWithDebInfo/4s6n5f54/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/D/Coding/Unity/ARTataSurya/.utmp/RelWithDebInfo/4s6n5f54/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/D/Coding/Unity/ARTataSurya/.utmp/RelWithDebInfo/4s6n5f54/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

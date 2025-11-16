@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImageLibrary
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 4824035064403437726
+  m_GuidHigh: 14442733514715619751
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5185218740163528793
+      m_GuidHigh: 16717144115781777058
+    m_SerializedTextureGuid:
+      m_GuidLow: 8436605900110714779
+      m_GuidHigh: 14043577280362669755
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: bumi
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4613213760838187773
+      m_GuidHigh: 14597344609110831508
+    m_SerializedTextureGuid:
+      m_GuidLow: 4284314861729276575
+      m_GuidHigh: 6753854356949634553
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: bulan
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4620103949395161060
+      m_GuidHigh: 14088647480291080091
+    m_SerializedTextureGuid:
+      m_GuidLow: 14309198038716875026
+      m_GuidHigh: 4235694584800845833
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: jupiter
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4937628460962271957
+      m_GuidHigh: 5090138111837066137
+    m_SerializedTextureGuid:
+      m_GuidLow: 9121181905674038177
+      m_GuidHigh: 11522694188646362
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: mars
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4830306254245027263
+      m_GuidHigh: 7222718194243564968
+    m_SerializedTextureGuid:
+      m_GuidLow: 7932201047133766952
+      m_GuidHigh: 5607146808647977497
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: matahari
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5747134897608483980
+      m_GuidHigh: 8576338622343325321
+    m_SerializedTextureGuid:
+      m_GuidLow: 9945269993796308982
+      m_GuidHigh: 4155016842391911418
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: merkurius
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5085058397669617339
+      m_GuidHigh: 18005983602968119731
+    m_SerializedTextureGuid:
+      m_GuidLow: 13777777000204280201
+      m_GuidHigh: 123086222131704937
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: neptunus
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5411752606019713562
+      m_GuidHigh: 13920217116499785402
+    m_SerializedTextureGuid:
+      m_GuidLow: 3081618692989783487
+      m_GuidHigh: 17695131076402898312
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: pluto
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4954268841252683904
+      m_GuidHigh: 9234772205162181793
+    m_SerializedTextureGuid:
+      m_GuidLow: 16362734981244352563
+      m_GuidHigh: 15143027263709934729
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: saturnus
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4815344581255293011
+      m_GuidHigh: 3132422103717647261
+    m_SerializedTextureGuid:
+      m_GuidLow: 11201652750898490477
+      m_GuidHigh: 14481641468048214569
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: uranus
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4969589846662668015
+      m_GuidHigh: 8891910251664996997
+    m_SerializedTextureGuid:
+      m_GuidLow: 13178844570333344734
+      m_GuidHigh: 14122175205782135240
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: venus
+    m_Texture: {fileID: 0}
